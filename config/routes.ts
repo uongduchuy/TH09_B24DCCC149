@@ -73,6 +73,12 @@
 		component: './TH07',
 	},
 	{
+		path: '/th09',
+		name: 'TH09: Kanban Task',
+		icon: 'ProfileOutlined',
+		component: './TH09',
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
